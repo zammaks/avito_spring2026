@@ -1,0 +1,69 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.labels {
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.labelRemove {
+  color: var(--color-error);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.labelRemove::before {
+  content: '';
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background: var(--color-error-bg);
+  border: 1px solid var(--color-error);
+  border-radius: 2px;
+}
+
+.labelAdd {
+  color: var(--color-success);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.labelAdd::before {
+  content: '';
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background: var(--color-success-bg);
+  border: 1px solid var(--color-success);
+  border-radius: 2px;
+}
+
+.diffText {
+  font-size: 14px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.add {
+  background: var(--color-success-bg);
+  color: var(--color-success);
+  border-radius: 2px;
+  padding: 0 2px;
+  text-decoration: none;
+  font-style: normal;
+}
+
+.remove {
+  background: var(--color-error-bg);
+  color: var(--color-error);
+  border-radius: 2px;
+  padding: 0 2px;
+  text-decoration: line-through;
+  font-style: normal;
+}
